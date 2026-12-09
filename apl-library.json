@@ -1,20 +1,20 @@
 {
-  "name": "hatch_min_requirements",
-  "package": "hatch-min-requirements",
-  "version": "1.0.0",
-  "title": "مكتبة hatch_min_requirements — مكتبة hatch_min_requirements للغة APL للغة APL",
-  "description": "مكتبة hatch_min_requirements للغة APL. كلمات عربية للغة APL تلف حزمة hatch_min_requirements.",
-  "entry": "hatch_min_requirements_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hatch-min-requirements"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hatch_min_requirements"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hatch_min_requirements"
+ "name": "hatch_min_requirements",
+ "package": "hatch-min-requirements",
+ "version": "1.0.0",
+ "title": "مكتبة hatch_min_requirements للغة APL",
+ "description": "مكتبة hatch_min_requirements للغة APL. كلمات عربية للغة APL تلف حزمة hatch_min_requirements.",
+ "entry": "hatch_min_requirements_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hatch-min-requirements"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hatch_min_requirements"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hatch_min_requirements"
 }
